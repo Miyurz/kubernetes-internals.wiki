@@ -18,5 +18,5 @@ In kube-system, listing all pods by IP to observe what node they are running, I 
  running on the master node have the same IP as the master. 
 
 
-**Find External IPs of nodes **
+**Find External IPs of nodes**
 `kubectl get nodes -o wide`
